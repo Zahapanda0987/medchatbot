@@ -14,7 +14,6 @@ env/
 .env/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -43,3 +42,5 @@ models/
 # Project specific
 chatbot.py
 chatbot_app.py
+config.bat
+node_modules

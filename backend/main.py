@@ -13,6 +13,8 @@ from backend.ocr import extract_text
 from PIL import Image
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     logger.info(f"Starting {settings.APP_NAME} v{settings.APP_VERSION}")
