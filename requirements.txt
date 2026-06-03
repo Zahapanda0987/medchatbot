@@ -1,0 +1,27 @@
+# Core
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.0.0
+
+# ML / Search
+sentence-transformers>=3.0.0
+faiss-cpu>=1.8.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# OCR
+pytesseract>=0.3.10
+opencv-python-headless>=4.9.0
+Pillow>=10.0.0
+
+# Frontend
+streamlit>=1.35.0
+requests>=2.31.0
+
+# Utility
+python-multipart>=0.0.9
+
+# To avoid downloading NVIDIA/CUDA binaries (~800MB), use CPU-only PyTorch:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+# Or use requirements-cpu.txt which handles this automatically.
